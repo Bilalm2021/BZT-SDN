@@ -1,1 +1,3 @@
-Features for models and surogate models
+# Comment 5 – Surrogate and NBVC Feature Subsets
+
+This folder contains the feature subsets used to train the surrogate models and the NBVC classifiers, highlighting the differences in their input feature configurations for the adversarial transferability evaluation.
